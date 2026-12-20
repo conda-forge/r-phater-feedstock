@@ -3,7 +3,7 @@
 
 package:
   name: r-phater
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c5c221d644f6ee6f69f03f7b73c93392c3bfe456cb71490a20022805bc33ab9b
 
 build:
-  number: 4
+  number: 5
   noarch: generic
   rpaths:
     - lib/R/lib/
